@@ -4,6 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Editor de PDF</title>
+<link rel="alternate" hreflang="pt-BR" href="https://firepitfy.github.io/index.html">
+<link rel="alternate" hreflang="en" href="https://firepitfy.github.io/en/index.html">
+<link rel="alternate" hreflang="es" href="https://firepitfy.github.io/es/index.html">
+<link rel="alternate" hreflang="x-default" href="https://firepitfy.github.io/index.html">
 <style>
 :root{--fundo:#fff;--texto:#1b1b1f;--suave:#5c5f66;--linha:#d9dce1;--acento:#2f5bd3;--cartao:#f4f6fb}
 @media (prefers-color-scheme:dark){:root{--fundo:#121316;--texto:#e6e7ea;--suave:#a3a6ad;--linha:#34363c;--acento:#9db4ff;--cartao:#1c1e23}}
@@ -13,6 +17,7 @@ header,main,footer{max-width:46rem;margin:0 auto;padding:0 16px}
 header{padding-top:1.25rem;display:flex;gap:1rem;flex-wrap:wrap;align-items:baseline}
 header strong{font-size:1.05rem;margin-right:auto}
 nav a{margin-left:1rem}
+.idioma{font-size:.9rem;color:var(--suave)}.idioma a{margin:0 .35rem 0 0}.idioma strong{margin-right:.35rem}
 a{color:var(--acento)}
 main{padding-bottom:2.5rem}
 h1{font-size:1.7rem;line-height:1.25;margin-top:1.75rem}h2{font-size:1.2rem;margin-top:2rem}
@@ -24,6 +29,7 @@ footer{border-top:1px solid var(--linha);padding:1rem 16px 2rem;color:var(--suav
 </head>
 <body>
 <header><strong>firepitfy</strong><nav><a href="index.html">Início</a><a href="privacidade.html">Privacidade</a><a href="suporte.html">Suporte</a></nav></header>
+<header class="idioma"><nav aria-label="Idioma"><strong>Português</strong> <a href="en/index.html" hreflang="en" lang="en">English</a> <a href="es/index.html" hreflang="es" lang="es">Español</a></nav></header>
 <main>
 <h1>Editor de PDF</h1>
 <p>App para Android que edita o texto de verdade dentro do PDF: troca palavras, corrige erros, move trechos, aplica tarja que remove o conteúdo de fato, assina e organiza páginas.</p>
